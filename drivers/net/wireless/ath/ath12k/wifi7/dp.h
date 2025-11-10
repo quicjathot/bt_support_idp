@@ -12,6 +12,7 @@
 
 struct ath12k_base;
 struct ath12k_dp;
+enum dp_monitor_mode;
 
 struct ath12k_dp *ath12k_wifi7_dp_device_alloc(struct ath12k_base *ab);
 void ath12k_wifi7_dp_device_free(struct ath12k_dp *dp);
